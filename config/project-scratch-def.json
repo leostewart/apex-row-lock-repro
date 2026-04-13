@@ -1,0 +1,10 @@
+{
+  "orgName": "Row Lock Repro",
+  "edition": "Enterprise",
+  "features": [],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}
